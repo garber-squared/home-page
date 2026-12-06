@@ -1,0 +1,78 @@
+---
+import Layout from '~/layouts/DocumentLayout.astro';
+import Clause from '~/components/document/Clause.astro';
+
+const metadata = {
+  title: 'In For A Penny',
+  description:
+    'In For A Penny is an Android app for weighing yourself every day. It records each weight in a Google Sheet in your own Google Drive.',
+};
+
+const supportEmail = 'support@garbersquared.com';
+
+const features = [
+  {
+    ref: '1.1',
+    name: 'One number a day',
+    text: 'Enter your weight and the app adds it, with the date, to your spreadsheet.',
+  },
+  {
+    ref: '1.2',
+    name: 'Your own spreadsheet',
+    text: 'The app creates a Google Sheet in your Google Drive. It works out a 7-day average and a fortnightly trend, and you can open, chart or export it like any other sheet.',
+  },
+  {
+    ref: '1.3',
+    name: 'Works offline',
+    text: 'Weights entered without a connection are kept on your phone and added to the sheet when you are back online.',
+  },
+  {
+    ref: '1.4',
+    name: 'Daily reminder',
+    text: 'An optional notification reminds you to weigh yourself.',
+  },
+  {
+    ref: '1.5',
+    name: 'Private by design',
+    text: 'Your data goes only to your own Google account. We have no server that receives it, and the app has no ads or analytics.',
+  },
+];
+
+const details = [
+  {
+    ref: '2.1',
+    name: 'Get the app',
+    text: 'Available for Android on',
+    href: 'https://play.google.com/store/apps/details?id=com.garbersquared.inforapenny',
+    linkText: 'Google Play',
+  },
+  { ref: '2.2', name: 'Requirements', text: 'Android 7.0 or later, and a Google account.' },
+  {
+    ref: '2.3',
+    name: 'Privacy',
+    text: 'How the app handles your data:',
+    href: '/privacy/in-for-a-penny',
+    linkText: 'In For A Penny Privacy Policy',
+  },
+  {
+    ref: '2.4',
+    name: 'Support',
+    text: 'Questions or problems:',
+    href: `mailto:${supportEmail}`,
+    linkText: supportEmail,
+  },
+];
+---
+
+<Layout metadata={metadata}>
+  <Clause
+    id="in-for-a-penny"
+    num="1"
+    title="In For A Penny"
+    intro="An Android app for weighing yourself every day. It records each weight in a Google Sheet in your own Google Drive."
+    rows={features}
+    isFirst
+  />
+
+  <Clause id="details" num="2" title="Details" rows={details} />
+</Layout>
