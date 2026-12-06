@@ -13,6 +13,8 @@ This Privacy Policy describes the policies and procedures of Garber Squared LLC 
 
 We are committed to protecting your privacy and handling your data in an open and transparent manner. By using our Services, you agree to the collection and use of information in accordance with this Privacy Policy.
 
+The In For A Penny app has its own policy, which applies instead of this one where the two differ: [In For A Penny Privacy Policy](/privacy/in-for-a-penny).
+
 ## Contact Information
 
 If you have any questions about this Privacy Policy or our data practices, you can contact us:
